@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Global mode: settings -->
+    <string name="global_mode_header">Глобальный режим (экспериментально)</string>
+    <string name="global_mode_header_summary">Использовать встроенные эффекты Android вместо записи звука</string>
+    <string name="global_mode_switch">Глобальный режим</string>
+    <string name="global_mode_switch_summary">Не требует разрешения на запись экрана и работает с приложениями, блокирующими захват. Работают только эквалайзеры, бас, компрессор и лимитер. Может поддерживаться не на всех телефонах.</string>
+    <string name="global_mode_unavailable">Этот телефон не поддерживает встроенный эффект, необходимый для глобального режима</string>
+    <string name="global_mode_info">Обычно это приложение записывает звук телефона, обрабатывает его и воспроизводит обратно. Для этого требуется разрешение на запись экрана, а некоторые приложения (например, Spotify) запрещают захват звука.\n\nГлобальный режим ничего не записывает. Он настраивает собственный системный звуковой эффект Android (тот же, что используют музыкальные плееры для эквалайзера) и передаёт в него ваши настройки. Поэтому он работает со всеми приложениями без запроса на запись.\n\nОграничение: встроенный эффект Android умеет выполнять только эквализацию, компрессию и лимитирование. Переносятся многополосный, графический (включая AutoEq и Match EQ) и параметрический эквалайзеры, усиление баса, FET-компрессор, максимайзер, управление выходом и баланс. Все остальные карточки становятся неактивными, пока включён глобальный режим, но их настройки сохраняются.\n\nОн добавляет небольшую задержку (около 40 мс), и разные телефоны работают с ним по-разному. Экран проверки покажет, что именно сделал Android.</string>
+    <string name="global_target">Что обрабатывать</string>
+    <string name="global_target_all">Весь звук</string>
+    <string name="global_target_apps">Каждое приложение отдельно</string>
+    <string name="global_target_info">«Весь звук» охватывает всё, что воспроизводится через основной музыкальный выход телефона, включая приложения, не объявляющие о воспроизведении. «Каждое приложение отдельно» работает только с плеерами, которые регистрируют аудиосессию для эквалайзеров (Poweramp, Neutron, Musicolet, VLC и др.) или которые приложение обнаруживает во время воспроизведения — это подходит для телефонов, где «Весь звук» не даёт эффекта.</string>
+    <string name="global_precision">Точность</string>
+    <string name="global_precision_20">Низкая задержка (около 20 мс)</string>
+    <string name="global_precision_40">Обычная (задержка около 40 мс)</string>
+    <string name="global_precision_80">Точный бас (задержка около 85 мс, видео может отставать)</string>
+    <string-array name="global_target_entries">
+        <item>@string/global_target_all</item>
+        <item>@string/global_target_apps</item>
+    </string-array>
+    <string-array name="global_precision_entries">
+        <item>@string/global_precision_20</item>
+        <item>@string/global_precision_40</item>
+        <item>@string/global_precision_80</item>
+    </string-array>
+    <string name="global_auto_preamp">Предотвращать клиппинг</string>
+    <string name="global_auto_preamp_summary">Снижает общую громкость на величину максимального усиления в эквалайзере, чтобы избежать искажений</string>
+    <string name="global_check">Проверить глобальный режим</string>
+    <string name="global_check_summary">Посмотреть, принял ли Android эффект, и скопировать отчёт</string>
+    <string name="global_mode_capture_running">Режим записи был запущен, поэтому сначала он был остановлен</string>
+
+    <!-- Global mode: cards -->
+    <string name="global_card_needs_capture">Требует режима записи. Отключено в глобальном режиме, ваши настройки сохранены.</string>
+    <string name="global_card_partial">В глобальном режиме здесь используется эквалайзер Android, поэтому часть параметров не влияет на звук</string>
+    <string name="global_card_bass_note">В глобальном режиме вместо этого используется фиксированная полка НЧ</string>
+    <string name="global_notice_title">Глобальный режим включён</string>
+    <string name="global_notice_body">Работают только эквалайзеры, бас, компрессор и лимитер. Нажмите, чтобы проверить работу.</string>
+    <string name="global_chain_order_note">В глобальном режиме порядок задаёт Android: усиление, эквалайзеры, компрессор, максимайзер, лимитер. Ваш сохранённый порядок вернётся после выключения глобального режима.</string>
+
+    <!-- Global mode: service and notifications -->
+    <string name="global_notification_title">Глобальный режим включён</string>
+    <string name="global_notification_text">Ваши настройки эквалайзера применяются через Android</string>
+    <string name="global_start_failed_title">Не удалось запустить глобальный режим</string>
+    <string name="global_start_failed_text">Android отклонил эффект: %1$s. Откройте экран проверки для подробностей.</string>
+    <string name="global_taken_over_title">Другое приложение перехватило звуковой эффект</string>
+    <string name="global_taken_over_text">Глобальный режим перестал изменять звук. Нажмите «Вернуть», чтобы попробовать снова.</string>
+    <string name="global_take_back">Вернуть</string>
+    <string name="global_dropped_title">Аудиосервис Android постоянно сбрасывает звуковой эффект</string>
+    <string name="global_dropped_text">Глобальный режим не смог удержать звуковой эффект после сбросов аудиосервисом Android, поэтому он оставлен выключенным. Нажмите «Вернуть», чтобы попробовать снова. Подробности на экране проверки.</string>
+    <string name="global_resume_title">Глобальный режим был остановлен</string>
+    <string name="global_resume_text">Нажмите, чтобы включить его снова</string>
+
+    <!-- Global mode: check screen -->
+    <string name="global_check_title">Проверка глобального режима</string>
+    <string name="global_check_copy">Копировать отчёт</string>
+    <string name="global_check_refresh">Обновить</string>
+    <string name="global_check_battery">Настройки батареи</string>
+    <string name="global_check_copied">Отчёт скопирован</string>
+    <string name="global_check_loading">Чтение состояния системы…</string>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="addon_label">Модуль выделения голоса для VIPER</string>
+    <string name="addon_title">Модуль выделения голоса</string>
+    <string name="addon_body">Это не отдельное приложение. Оно содержит речевую модель и движок для карточки «Выделение голоса» в VIPER, чтобы основное приложение оставалось компактным для тех, кто не пользуется этой функцией.\n\nЗдесь ничего не нужно настраивать. Откройте VIPER и включите «Выделение голоса» — карточка покажет, когда модуль найден.\n\nЧтобы удалить его, удалите как обычное приложение. После этого карточка снова предложит скачать его.</string>
+    <string name="addon_open_app">Открыть VIPER</string>
+    <string name="addon_get_app">Скачать VIPER</string>
+    <string name="addon_version">Версия %1$s, интерфейс %2$d. Требуется VIPER того же выпуска.</string>
+    <string name="addon_licences_title">Лицензии</string>
+</resources>

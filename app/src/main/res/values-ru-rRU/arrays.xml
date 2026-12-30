@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string-array name="vdynbass_modes">
+        <item>Флагманские накладные (v2)</item>
+        <item>Высокого класса накладные (v2)</item>
+        <item>Обычные накладные (v2)</item>
+        <item>Бюджетные накладные (v2)</item>
+        <item>Обычные вкладыши (v2)</item>
+        <item>Флагманские накладные (v1)</item>
+        <item>Высокого класса накладные (v1)</item>
+        <item>Обычные накладные (v1)</item>
+        <item>Обычные вкладыши (v1)</item>
+        <item>Наушники Apple</item>
+        <item>Наушники Monster</item>
+        <item>Наушники Moto</item>
+        <item>Наушники Philips</item>
+        <item>SHP2000</item>
+        <item>SHP9000</item>
+        <item>Неизвестный тип I</item>
+        <item>Неизвестный тип II</item>
+        <item>Неизвестный тип III</item>
+        <item>Неизвестный тип IV</item>
+        <item>Пользовательский (ручные ползунки)</item>
+    </string-array>
+    <string-array name="dyneq_modes">
+        <item>Что выше порога</item>
+        <item>Что ниже порога</item>
+    </string-array>
+    <string-array name="maxr_clip_shapes">
+        <item>Плавный (максимальная плотность)</item>
+        <item>Классический</item>
+        <item>Жёсткий (только пики)</item>
+    </string-array>
+    <string-array name="ms_modes">
+        <item>Вся стереобаза</item>
+        <item>Только центр (Mid)</item>
+        <item>Только края (Side)</item>
+    </string-array>
+    <string-array name="loudness_modes">
+        <item>Классический (две полки)</item>
+        <item>Кривые ISO 226:2023</item>
+    </string-array>
+    <string-array name="binaural_sources">
+        <item>Встроенный: манекен MIT KEMAR</item>
+        <item>Мой собственный SOFA-файл</item>
+    </string-array>
+    <string-array name="shaper_focus_modes">
+        <item>Узкие пики</item>
+        <item>Сбалансированный</item>
+        <item>Широкая резкость</item>
+    </string-array>
+    <string-array name="exciter_characters">
+        <item>Тёплый</item>
+        <item>Ретро</item>
+        <item>Лента</item>
+        <item>Лампа</item>
+        <item>Триод</item>
+    </string-array>
+    <string-array name="pitchshift_modes">
+        <item>Гранулярный (мгновенно)</item>
+        <item>Плавный (чище, небольшая задержка)</item>
+        <item>Rubber Band (лучший, нужен модуль)</item>
+        <item>Rubber Band, сохранить тембр голоса</item>
+        <item>Signalsmith (очень чистый, встроенный, задержка 0,15 с)</item>
+        <item>Signalsmith, сохранить тембр голоса</item>
+    </string-array>
+</resources>

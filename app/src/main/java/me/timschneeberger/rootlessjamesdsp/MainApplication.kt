@@ -10,6 +10,7 @@ import android.content.res.Configuration
 import android.os.Build
 import android.os.StrictMode
 import androidx.appcompat.app.AppCompatDelegate
+import androidx.core.os.LocaleListCompat
 import com.pluto.Pluto
 import com.pluto.plugins.exceptions.PlutoExceptions
 import com.pluto.plugins.exceptions.PlutoExceptionsPlugin
@@ -256,6 +257,16 @@ open class MainApplication : Application(), SharedPreferences.OnSharedPreference
 
         onSharedPreferenceChanged(prefs.preferences, getString(R.string.key_appearance_theme_mode))
         prefs.registerOnSharedPreferenceChangeListener(this)
+
+        // Default to Russian on first launch regardless of device locale,
+        // while still allowing the user to switch languages later.
+        val localePrefs = getSharedPreferences("viper_locale_defaults", Context.MODE_PRIVATE)
+        if (!localePrefs.getBoolean("default_ru_locale_applied", false)) {
+            if (AppCompatDelegate.getApplicationLocales().isEmpty) {
+                AppCompatDelegate.setApplicationLocales(LocaleListCompat.forLanguageTags("ru-RU"))
+            }
+            localePrefs.edit().putBoolean("default_ru_locale_applied", true).apply()
+        }
 
         registerLocalReceiver(receiver, IntentFilter().apply {
             addAction(Constants.ACTION_REPORT_SAMPLE_RATE)

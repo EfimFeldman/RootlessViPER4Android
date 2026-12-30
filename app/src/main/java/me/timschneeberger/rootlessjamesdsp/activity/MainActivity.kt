@@ -385,7 +385,7 @@ class MainActivity : BaseActivity() {
         setContentView(binding.root)
 
         if (me.timschneeberger.rootlessjamesdsp.utils.V4aMode.isOn(this))
-            title = "ViPER4Android FX"
+            title = "VIPER"
         // Classic theme: title sits left, as in V4A and the modern RE port.
         // This must run after setContentView: binding is lateinit and is only
         // assigned during inflation, so touching it earlier crashes on launch.

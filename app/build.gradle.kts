@@ -1,4 +1,4 @@
-﻿import com.android.build.gradle.internal.tasks.R8Task
+import com.android.build.gradle.internal.tasks.R8Task
 import com.android.build.api.artifact.SingleArtifact
 import com.google.firebase.crashlytics.buildtools.gradle.CrashlyticsExtension
 import java.util.Base64
@@ -27,7 +27,7 @@ android {
         versionCode = AndroidConfig.versionCode
         versionName = AndroidConfig.versionName
 
-        manifestPlaceholders["label"] = "RootlessViPER4Android"
+        manifestPlaceholders["label"] = "VIPER"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
@@ -142,7 +142,7 @@ android {
         create("rootless") {
             dimension = "version"
 
-            manifestPlaceholders["label"] = "RootlessViPER4Android"
+            manifestPlaceholders["label"] = "VIPER"
             applicationId = "com.alienware377.viper4android.rootless"
             AndroidConfig.minSdk = 29
             minSdk = AndroidConfig.minSdk
@@ -156,7 +156,7 @@ android {
         create("rootful") {
             dimension = "version"
 
-            manifestPlaceholders["label"] = "RootfulViPER4Android"
+            manifestPlaceholders["label"] = "VIPER"
             // NOTE: archivesBaseName is a project-wide property, so setting it per
             // flavor makes the last-configured flavor win for every variant. The
             // base name is set once above and deliberately says neither rootless
@@ -432,8 +432,8 @@ tasks.register("verifyLaunchAllowlist") {
         // applicationId per flavour, plus the .debug suffix debug builds carry.
         // Release builds no longer add a suffix.
         val expected = listOf(
-            "com.alienware377.viper4android.rootless" to "RootlessViPER4Android",
-            "com.alienware377.viper4android.rootful" to "RootfulViPER4Android"
+            "com.alienware377.viper4android.rootless" to "VIPER",
+            "com.alienware377.viper4android.rootful" to "VIPER"
         )
         val missing = mutableListOf<String>()
         expected.forEach { (appId, label) ->

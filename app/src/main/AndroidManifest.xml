@@ -66,6 +66,10 @@
             android:theme="@style/Theme.RootlessJamesDSP"
             android:windowSoftInputMode="adjustPan">
 
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/shortcuts" />
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -275,6 +279,22 @@
             android:excludeFromRecents="true"
             android:label=""
             android:theme="@style/Theme.Transparent" />
+
+        <activity
+            android:name=".activity.ProcessingActionActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:launchMode="singleInstance"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:label="@string/shortcut_processing_action_label"
+            android:theme="@style/Theme.Transparent">
+            <intent-filter>
+                <action android:name="me.timschneeberger.rootlessjamesdsp.ACTION_ENABLE_PROCESSING" />
+                <action android:name="me.timschneeberger.rootlessjamesdsp.ACTION_DISABLE_PROCESSING" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
 
         <!-- Services -->
         <service

@@ -32,6 +32,9 @@ jobs:
           keytool -list -v -keystore keystore/debug.keystore -storepass android \
             | grep 'SHA256:'
 
+      - name: Run unit tests (verify allowlist & locale config)
+        run: ./gradlew testRootlessFdroidDebugUnitTest --no-daemon
+
       - name: Build rootless release APK (FOSS, optimized)
         run: ./gradlew assembleRootlessFdroidRelease --no-daemon
 
@@ -40,7 +43,7 @@ jobs:
         with:
           name: RootlessViPER4Android-release
           path: app/build/outputs/apk/rootlessFdroid/release/*.apk
-          retention-days: 2
+          retention-days: 30
 
       # Root testers need the rootful APK, which is a different package
       # (com.alienware377.viper4android.rootful) and installs alongside the
@@ -53,7 +56,7 @@ jobs:
         with:
           name: RootfulViPER4Android-release
           path: app/build/outputs/apk/rootfulFdroid/release/*.apk
-          retention-days: 2
+          retention-days: 30
 
       # Voice isolation's speech model and ONNX Runtime ship as a separate
       # add-on APK, published next to the app, so the app itself stays small.
@@ -67,7 +70,7 @@ jobs:
         with:
           name: RootlessViPER4Android-voice-isolation-addon
           path: voiceaddon/build/outputs/apk/release/*.apk
-          retention-days: 2
+          retention-days: 30
 
       # The Magisk module carries this fork's engine as a system-wide effect,
       # so root mode runs our effects rather than the stock JamesDSP set.
@@ -82,4 +85,4 @@ jobs:
         with:
           name: RootfulViPER4Android-engine-module
           path: build/rv4a-engine-module.zip
-          retention-days: 2
+          retention-days: 30

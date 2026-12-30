@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="enable_processing"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_power_on"
+        android:shortcutShortLabel="@string/shortcut_enable_processing"
+        android:shortcutLongLabel="@string/shortcut_enable_processing">
+        <intent
+            android:action="me.timschneeberger.rootlessjamesdsp.ACTION_ENABLE_PROCESSING"
+            android:targetPackage="com.alienware377.viper4android.rootless"
+            android:targetClass="me.timschneeberger.rootlessjamesdsp.activity.ProcessingActionActivity" />
+    </shortcut>
+    <shortcut
+        android:shortcutId="disable_processing"
+        android:enabled="true"
+        android:icon="@drawable/ic_shortcut_power_off"
+        android:shortcutShortLabel="@string/shortcut_disable_processing"
+        android:shortcutLongLabel="@string/shortcut_disable_processing">
+        <intent
+            android:action="me.timschneeberger.rootlessjamesdsp.ACTION_DISABLE_PROCESSING"
+            android:targetPackage="com.alienware377.viper4android.rootless"
+            android:targetClass="me.timschneeberger.rootlessjamesdsp.activity.ProcessingActionActivity" />
+    </shortcut>
+</shortcuts>
